@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IV Semester GPA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>IV Semester GPA Calculator</h1>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>Course Code</th>
+            <th>Course Name</th>
+            <th>Credits</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+        <tbody id="courseTable">
+          <tr>
+            <td>1</td>
+            <td>EBMA22011</td>
+            <td>Statistics for Computer Engineers</td>
+            <td>4</td>
+            <td><select class="gradeSelect"></select></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>EBCS22004</td>
+            <td>Design and Analysis of Algorithms</td>
+            <td>3</td>
+            <td><select class="gradeSelect"></select></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>EBCS22005</td>
+            <td>Operating System</td>
+            <td>3</td>
+            <td><select class="gradeSelect"></select></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>EBEC22ID2</td>
+            <td>Microprocessor and Microcontrollers</td>
+            <td>3</td>
+            <td><select class="gradeSelect"></select></td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>EBEC22104/EBEC22105</td>
+            <td>The Indian Constitution / Indian Traditional Knowledge (Audit)</td>
+            <td>0</td>
+            <td><select class="gradeSelect"></select></td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>EBEC22IL2</td>
+            <td>Microprocessor and Microcontrollers Lab</td>
+            <td>1</td>
+            <td><select class="gradeSelect"></select></td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>EBCS22L03</td>
+            <td>Design and Analysis of Algorithms Lab</td>
+            <td>1</td>
+            <td><select class="gradeSelect"></select></td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>EBCS22L04</td>
+            <td>Operating System Lab</td>
+            <td>1</td>
+            <td><select class="gradeSelect"></select></td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>EBCS22ET4</td>
+            <td>Java Programming</td>
+            <td>3</td>
+            <td><select class="gradeSelect"></select></td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td>EBEC22101</td>
+            <td>Technical Skill I</td>
+            <td>1</td>
+            <td><select class="gradeSelect"></select></td>
+          </tr>
+          <tr>
+            <td>11</td>
+            <td>EBCC22106</td>
+            <td>Soft Skill I - Employability Skills</td>
+            <td>1</td>
+            <td><select class="gradeSelect"></select></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <button onclick="calculateGPA()">Calculate GPA</button>
+    <p id="gpaResult">GPA: -</p>
+  </div>
+
+  <footer>
+    <p>Made with ❤️ by MI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
